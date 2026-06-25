@@ -1,0 +1,4 @@
+region,date,election_type,registered_voters,votes_cast,turnout_rate,early_votes,mail_in_votes
+Oregon,2024-11-05,General,2100000,1470000,70.0,441000,220500
+Washington,2024-11-05,General,3200000,2240000,70.0,672000,336000
+Colorado,2024-11-05,General,1800000,1260000,70.0,378000,189000
